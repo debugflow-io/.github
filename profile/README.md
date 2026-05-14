@@ -22,7 +22,7 @@ DebugFlow turns raw alerts into actionable diagnoses. When an error hits your st
 
 ## Who we are
 
-Built by engineers who got tired of pasting stack traces into chat windows at 2 AM. Based in Portugal.
+Built by engineers who got tired of pasting stack traces into chat windows at 2 AM. Based in Brazil.
 
 ## Stay in the loop
 
